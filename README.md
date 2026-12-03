@@ -63,7 +63,7 @@ The raw dataset is excluded from this repository because of its large size.
 2. Install the required Python libraries.
 3. Place the raw CSV dataset in the project data directory.
 4. Execute the data cleaning script.
-5. Open and execute capstone-eda.ipynb.
+5. Open and execute capstone-eda.ipynb
 
 ## Conclusion
 
