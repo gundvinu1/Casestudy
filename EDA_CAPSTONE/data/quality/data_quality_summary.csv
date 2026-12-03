@@ -1,0 +1,15 @@
+metric,before,after,source
+rows,2030000,2000000,Uploaded PySpark report; not independently rerun
+delivery_date_null,405875,399817,Uploaded PySpark report; not independently rerun
+seller_rating_null,203413,0,Uploaded PySpark report; not independently rerun
+customer_rating_null,203413,0,Uploaded PySpark report; not independently rerun
+payment_mode_null,338420,0,Uploaded PySpark report; not independently rerun
+return_reason_null,1725017,1699451,Uploaded PySpark report; not independently rerun
+columns,30,46,Uploaded PySpark report; not independently rerun
+payment_mode_imputed_cod,,333422,Uploaded PySpark report; not independently rerun
+price_mismatch,,100075,Uploaded PySpark report; not independently rerun
+delivery_date_error,,32210,Uploaded PySpark report; not independently rerun
+negative_discount_error,,95205,Uploaded PySpark report; not independently rerun
+invalid_discount_error,,95411,Uploaded PySpark report; not independently rerun
+negative_price_error,,90718,Uploaded PySpark report; not independently rerun
+negative_shipping_error,,10003,Uploaded PySpark report; not independently rerun
