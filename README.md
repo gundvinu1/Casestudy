@@ -152,4 +152,4 @@ Two separate cleaning implementations exist in the project deliverables and shou
 ## Team & Maintainer
 
 **Team No. 4** — PG-DBDA | C-DAC Kharghar, Navi Mumbai  
-Repository Maintainer: **Vinayak Gund** (`gundvinu1`)
+
