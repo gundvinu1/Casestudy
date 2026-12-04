@@ -43,7 +43,7 @@ This project performs Exploratory Data Analysis (EDA) on approximately 2 million
 
 - `EDA_CAPSTONE/notebooks/` — Main (`capstone-eda.ipynb`) and module EDA Jupyter notebooks
 - `EDA_CAPSTONE/scripts/` — Data cleaning Python script (`data_cleaning.py`)
-- `EDA_CAPSTONE/data/` — Data quality summaries (`data/quality/`) and `.gitkeep` placeholders for `raw/` and `processed/`
+- `EDA_CAPSTONE/data/` — Raw dataset (`data/raw/` via Git LFS), processed dataset (`data/processed/` via Git LFS), and data quality summaries (`data/quality/`)
 - `EDA_CAPSTONE/reports/` — Project documentation and PDF reports
 - `EDA_CAPSTONE/visualizations/` — Charts and graphs
 
@@ -53,17 +53,17 @@ This project performs Exploratory Data Analysis (EDA) on approximately 2 million
 - 30 columns
 - Period: 2022–2024
 
-The raw and processed transaction datasets are excluded from this repository via `.gitignore` because of their large size.
+The raw (`EDA_CAPSTONE/data/raw/ecommerce-transactions-raw.csv`) and processed (`EDA_CAPSTONE/data/processed/ecommerce-transactions-cleaned.xls`) transaction datasets are stored via **Git LFS**.
 
 ## How to Run
 
-1. Clone the repository.
+1. Install [Git LFS](https://git-lfs.com/) (`git lfs install`) and clone the repository (run `git lfs pull` if dataset files appear as small pointer files).
 2. Install the required Python libraries:
    ```bash
    cd EDA_CAPSTONE
    pip install -r requirements.txt
    ```
-3. Place the original CSV in `EDA_CAPSTONE/data/raw/ecommerce-transactions-raw.csv`.
+3. Verify `EDA_CAPSTONE/data/raw/ecommerce-transactions-raw.csv` is present locally.
 4. Run `python scripts/data_cleaning.py` from the `EDA_CAPSTONE/` directory to export the Pandas cleaned CSV.
 5. Open and execute `EDA_CAPSTONE/notebooks/capstone-eda.ipynb` (or any member notebook) and run all cells from the start. Each notebook reads raw data and repeats the same setup so it can run independently.
 

@@ -2,6 +2,8 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/raw/ecommerce-transactions-raw.csv
+!data/processed/ecommerce-transactions-cleaned.xls
 .ipynb_checkpoints/
 __pycache__/
 .venv/
